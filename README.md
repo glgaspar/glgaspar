@@ -24,6 +24,13 @@ Here is a curated list of my real, open-source projects that somehow compiled an
 *   **[Front Desk](https://github.com/glgaspar/front_desk) | [Interface](https://github.com/glgaspar/front_desk_interface)** (`Go` / `TypeScript`)
     *Because CasaOS was far too stable and user-friendly.* A server management system powered by hand-crafted, jenky Go backend code, with a Next.js frontend to display connection and server failures in beautiful, type-safe magenta.
 
+*   **[Inventory](https://github.com/glgaspar/inventory)** (`Java`)
+    A home inventory app for an ancient Intermec barcode scanner running Android 4.2. Scan the groceries, count the toilet paper, hit send. Only the interface exists so far: the backend is pending, so everything goes straight into a mocked API that forgets it immediately.
+
+### Music (Allegedly)
+*   **[minusOne](https://github.com/glgaspar/minusOne)** (`Go`)
+    A tool to learn any part of any song from a YouTube link. It splits the song into tracks, identifies the instruments, fetches the lyrics and the tabs for each one, and lets you mute your part and play or sing along *minus one*. Track splitting is still a TODO, so for now it mostly teaches you that the original artist is better at this than you.
+
 ### Gaming & Emulation
 *   **[GO ROM Downloader](https://github.com/glgaspar/go-rom-downloader)** (`Go`)
     A Go-based retro game downloader that organizes files perfectly for ROMM. Built utilizing a prestigious open-source design pattern commonly referred to as *"stolen from github user anarqz"*.

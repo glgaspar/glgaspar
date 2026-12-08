@@ -8,11 +8,11 @@ Although my official title is *Writer of Questionable Code*, I have somehow acqu
 
 | Domain | Technologies | Experience & Survival Rate |
 | :--- | :--- | :--- |
-| **Backend & Automation** | `Go`, `Python`, `Node.js` (TypeScript/JavaScript) | 99.8% compiler success rate (until run). |
-| **Frontend Disaster** | `React.js`, `Next.js`, Vanilla CSS | 80% (looks stunning in `#b3078b` magenta, might crash the browser). |
+| **Backend & Automation** | `Go`, `Python`, `Node.js` (TypeScript/JavaScript), `Java` (Android 4.2, against my will) | 99.8% compiler success rate (until run). |
+| **Frontend Disaster** | `React.js`, `Next.js`, `htmx`, `Tailwind`, Vanilla CSS | 80% (looks stunning in `#b3078b` magenta, might crash the browser). |
 | **Data Destruction** | `PostgreSQL`, `SQL Server`, Web Scraping (`Selenium`, `Pandas`) | Aggressive scrapers designed to bypass security (and logic). |
 | **DevOps & Infrastructure** | `Docker`, `Kubernetes`, `Proxmox`, `TrueNAS`, `Nginx`, `Cloudflare Tunnels` | 50% uptime depending on solar flares and local power grid. |
-| **In-Security** | Cybersecurity at PUCPR (NetSec, Security-by-Design, Pentesting) | Legally studying how to break the things I just built. |
+| **In-Security** | Postgraduate Specialization in Cybersecurity, PUCPR (NetSec, Security-by-Design, Pentesting, `NIST CSF 2.0`, `LGPD`, `MITRE ATT&CK`) | Graduated. Now legally certified to break the things I just built, and to put a ROSI on it. |
 
 ---
 
@@ -22,14 +22,14 @@ Here is a curated list of my real, open-source projects that somehow compiled an
 
 ### Homelab & Control
 *   **[Front Desk](https://github.com/glgaspar/front_desk) | [Interface](https://github.com/glgaspar/front_desk_interface)** (`Go` / `TypeScript`)
-    *Because CasaOS was far too stable and user-friendly.* A server management system powered by hand-crafted, jenky Go backend code, with a Next.js frontend to display connection and server failures in beautiful, type-safe magenta.
+    *Because CasaOS was far too stable and user-friendly.* A homelab dashboard and Docker Compose manager: deploys, updates and tails the logs of every app on the server, wires them into Cloudflare Tunnels, Nginx Proxy Manager and Pi-hole, and watches CPU, memory and disks. Comes with a widget SDK, so third parties can also contribute to the failures, all displayed in beautiful, type-safe magenta.
 
-*   **[Inventory](https://github.com/glgaspar/inventory)** (`Java`)
-    A home inventory app for an ancient Intermec barcode scanner running Android 4.2. Scan the groceries, count the toilet paper, hit send. Only the interface exists so far: the backend is pending, so everything goes straight into a mocked API that forgets it immediately.
+*   **[Inventory](https://github.com/glgaspar/inventory)** (`Java` / `Go`)
+    A home inventory system for an ancient Intermec barcode scanner running Android 4.2. Scan the groceries, count the toilet paper, hit send. The backend is real now: a Go API with users, an audit log and a web UI, unknown barcodes looked up on Open Food Facts, and an AI that checks what's left in the pantry and suggests what to cook. It speaks plain HTTP, because the scanner predates modern TLS and so do my standards.
 
 ### Music (Allegedly)
 *   **[minusOne](https://github.com/glgaspar/minusOne)** (`Go`)
-    A tool to learn any part of any song from a YouTube link. It splits the song into tracks, identifies the instruments, fetches the lyrics and the tabs for each one, and lets you mute your part and play or sing along *minus one*. Track splitting is still a TODO, so for now it mostly teaches you that the original artist is better at this than you.
+    A self-hosted app to learn any part of any song from a YouTube link. It splits the song into vocals, drums, bass, guitar and piano, fetches word-timed lyrics, detects the chords and key, and lets you mute your part and play or sing along *minus one*: slow it down, loop the bit you keep missing, record a take. Doubles as a karaoke night server with a shared queue on the TV. Tabs are still a TODO, so it can tell you which chords you're getting wrong, just not where to put your fingers.
 
 ### Gaming & Emulation
 *   **[GO ROM Downloader](https://github.com/glgaspar/go-rom-downloader)** (`Go`)
@@ -37,7 +37,9 @@ Here is a curated list of my real, open-source projects that somehow compiled an
 *   **[Pessimo Console](https://github.com/glgaspar/pessimoConsole)** (`PowerShell`)
     Transforms old, crying PCs into dedicated gaming consoles. It disables Secure Boot just to show our custom boot logo, bypasses `explorer.exe` so you never have to look at Windows, and forces you to use Task Manager just to connect a controller.
 
-### CLI & Productivity (Or lack thereof)
+### Productivity (Or lack thereof)
+*   **[noteTaker](https://github.com/glgaspar/noteTaker)** (`Go` / `htmx`)
+    A self-hosted Evernote clone, built because I couldn't get used to anything else and refused to pay for the original. Block editor with real-time co-editing, nested folders, sharing, Portuguese-aware search, import/export. Also pulls tasks out of my email, webhooks and APIs, and lets an LLM sort the inbox so I can ignore it more efficiently.
 *   **[jui](https://github.com/glgaspar/jui)** (`Go`)
     A Jenkins TUI. Watch your builds fail in real-time without the overhead of opening a bloated browser tab. High-speed, command-line disappointment.
 *   **[yatch](https://github.com/glgaspar/yatch)** (`Python`)
